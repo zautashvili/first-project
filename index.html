@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORDER</title>
+</head>
+
+<body>
+    <h1>პიცის შეკვეთა</h1>
+    <form>
+        <p>
+            <label for="name">სახელი</label>
+            <input id="name" name="fullname" type="text" required minlength="2">
+        </p>
+        <p>
+            <label for="phone">ტელეფონი</label>
+            <input id="phone" name="phone" type="tel" required>
+        </p>
+        <p>
+            <label for="date">მიტანის თარიღი</label>
+            <input id="date" name="date" type="date">
+        </p>
+        <p>
+            <label for="count">რაოდენობა</label>
+            <input id="count" name="count" type="number" required min="1" max="10">
+        </p>
+        <p>
+            <label for="note">კომენტარი</label>
+            <textarea id="note" name="note"></textarea>
+        </p>
+
+        <p>ზომა:
+            <input type="radio" id="small" name="size" value="small">
+            <label for="small">პატარა</label>
+
+            <input type="radio" id="big" name="size" value="big">
+            <label for="big">დიდი</label>
+        </p>
+
+        <p>
+            <input type="checkbox" id="cheese" name="cheese">
+            <label for="cheese">ორმაგი ყველი</label>
+        </p>
+
+        <p>
+            <label for="pay">გადახდა</label>
+            <select id="pay" name="pay">
+                <option>ნაღდი</option>
+                <option>ბარათით</option>
+                <option>კრიპტო</option>
+                <option>კრიპტო</option>
+                <option>კრიპტო</option>
+                <option>კრიპტო</option>
+                <option>კრიპტო</option>
+            </select>
+        </p>
+
+        <button>შეკვეთა</button>
+    </form>
+</body>
+
+</html>
